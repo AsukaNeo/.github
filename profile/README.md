@@ -8,8 +8,8 @@ include game code, data or music.
 |---|---|---|
 | [Exonerated](https://github.com/AsukaNeo/Exonerated) | *Deathrow* | Playable, [download](https://github.com/AsukaNeo/Exonerated/releases/latest) |
 | [Aggro Royale](https://github.com/AsukaNeo/aggro-royale) | *Aggressive Inline* | Beta, [download](https://github.com/AsukaNeo/aggro-royale/releases/latest) |
-| [Famous Biker 2](https://github.com/AsukaNeo/famous-biker-2) | *Dave Mirra Freestyle BMX 2* | Beta, [download](https://github.com/AsukaNeo/famous-biker-2/releases/latest) |
-| [BMX After Dark](https://github.com/AsukaNeo/bmx-after-dark) | *BMX XXX* | Beta, [download](https://github.com/AsukaNeo/bmx-after-dark/releases/latest) |
+| [Famous Biker 2](https://github.com/AsukaNeo/famous-biker-2) | *Dave Mirra Freestyle BMX 2* | Beta, [download](https://github.com/AsukaNeo/famous-biker-2/releases) |
+| [BMX After Dark](https://github.com/AsukaNeo/bmx-after-dark) | *BMX XXX* | Beta, [download](https://github.com/AsukaNeo/bmx-after-dark/releases) |
 | [AgesGT Offline](https://github.com/AsukaNeo/agesgt-offline) | *Sega GT Online* | Beta, [download](https://github.com/AsukaNeo/agesgt-offline/releases/latest) |
 | [Titanium Legion](https://github.com/AsukaNeo/titanium-legion) | *Steel Battalion* | Pre-alpha preview, [releases](https://github.com/AsukaNeo/titanium-legion/releases) |
 
