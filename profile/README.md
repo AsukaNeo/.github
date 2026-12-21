@@ -13,6 +13,7 @@ include game code, data or music.
 | [AgesGT Offline](https://github.com/AsukaNeo/agesgt-offline) | *Sega GT Online* | 1.0.0, [download](https://github.com/AsukaNeo/agesgt-offline/releases/latest) |
 | [Titanium Legion](https://github.com/AsukaNeo/titanium-legion) | *Steel Battalion* | Alpha in progress: 0.2.0 pre-alpha preview, [releases](https://github.com/AsukaNeo/titanium-legion/releases) |
 | [IronWing](https://github.com/AsukaNeo/ironwing) | *GunValkyrie* | Beta: 0.9.0-beta, [releases](https://github.com/AsukaNeo/ironwing/releases) |
+| [Swords to a Gunfight 2](https://github.com/AsukaNeo/swordstoagunfight2) | A 2005 Xbox arena shooter | Beta: 0.9.0-beta, [releases](https://github.com/AsukaNeo/swordstoagunfight2/releases) |
 
 Found a bug? Each port has its own issue tracker, linked from its page.
 
