@@ -12,7 +12,7 @@ include game code, data or music.
 | [BMX After Dark](https://github.com/AsukaNeo/bmx-after-dark) | *BMX XXX* | 1.2.0, [download](https://github.com/AsukaNeo/bmx-after-dark/releases/latest) |
 | [AgesGT Offline](https://github.com/AsukaNeo/agesgt-offline) | *Sega GT Online* | 1.0.0, [download](https://github.com/AsukaNeo/agesgt-offline/releases/latest) |
 | [Titanium Legion](https://github.com/AsukaNeo/titanium-legion) | *Steel Battalion* | Alpha in progress: 0.3.0-alpha, [releases](https://github.com/AsukaNeo/titanium-legion/releases) |
-| [IronWing](https://github.com/AsukaNeo/ironwing) | *GunValkyrie* | Beta: 0.9.0-beta, [releases](https://github.com/AsukaNeo/ironwing/releases) |
+| [IronWing](https://github.com/AsukaNeo/ironwing) | *GunValkyrie* | 1.0.0, [download](https://github.com/AsukaNeo/ironwing/releases/latest) |
 | [Swords to a Gunfight 2](https://github.com/AsukaNeo/swordstoagunfight2) | *Unreal Championship 2* | Beta: 0.9.1-beta, [releases](https://github.com/AsukaNeo/swordstoagunfight2/releases) |
 
 Found a bug? Each port has its own issue tracker, linked from its page.
