@@ -14,6 +14,7 @@ include game code, data or music.
 | [Titanium Legion](https://github.com/AsukaNeo/titanium-legion) | *Steel Battalion* | Beta: 0.4.1-beta, [releases](https://github.com/AsukaNeo/titanium-legion/releases) |
 | [IronWing](https://github.com/AsukaNeo/ironwing) | *GunValkyrie* | 1.0.1, [download](https://github.com/AsukaNeo/ironwing/releases/latest) |
 | [Swords to a Gunfight 2](https://github.com/AsukaNeo/swordstoagunfight2) | *Unreal Championship 2* | Beta: 0.9.1-beta, [releases](https://github.com/AsukaNeo/swordstoagunfight2/releases) |
+| [Gunfight Championship](https://github.com/AsukaNeo/gunfight-championship) | *Unreal Championship* | 1.0.0, [download](https://github.com/AsukaNeo/gunfight-championship/releases/latest) |
 
 Found a bug? Each port has its own issue tracker, linked from its page.
 
