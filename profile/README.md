@@ -15,7 +15,7 @@ include game code, data or music.
 | [IronWing](https://github.com/AsukaNeo/ironwing) | *GunValkyrie* | 1.1.0, [download](https://github.com/AsukaNeo/ironwing/releases/latest) |
 | [Swords to a Gunfight 2](https://github.com/AsukaNeo/swordstoagunfight2) | *Unreal Championship 2* | 1.0.0, [download](https://github.com/AsukaNeo/swordstoagunfight2/releases/latest) |
 | [Gunfight Championship](https://github.com/AsukaNeo/gunfight-championship) | *Unreal Championship* | 1.1.0, [download](https://github.com/AsukaNeo/gunfight-championship/releases/latest) |
-| [Open Mountains 3](https://github.com/AsukaNeo/open-mountains-3) | *SSX 3*, with the courses of *SSX Tricky* and *SSX On Tour* | 1.0.1, [download](https://github.com/AsukaNeo/open-mountains-3/releases/latest) |
+| [Open Mountains 3](https://github.com/AsukaNeo/open-mountains-3) | *SSX 3*, with the courses of *SSX Tricky* and *SSX On Tour* | 1.1.0, [download](https://github.com/AsukaNeo/open-mountains-3/releases/latest) |
 | [Kusanagi](https://github.com/AsukaNeo/kusanagi) | *Murakumo: Renegade Mech Pursuit* | 1.0.0, [download](https://github.com/AsukaNeo/kusanagi/releases/latest) |
 
 Found a bug? Each port has its own issue tracker, linked from its page.
